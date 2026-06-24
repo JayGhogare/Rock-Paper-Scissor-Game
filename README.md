@@ -1,12 +1,12 @@
-✂️ Rock Paper Scissors Game
+🎮 Rock Paper Scissor Game
 
 📌 About the Project
 
-The Rock Paper Scissors Game is a fun Python project where the user plays against the computer.
+The Rock Paper Scissor Game is a fun Python project where the user plays against the computer.
 
-The computer randomly selects Rock, Paper, or Scissors, and the program determines the winner based on the game rules.
+The computer randomly selects Rock, Paper, or Scissor, and the program determines the winner based on the game rules. The user gets multiple attempts to win the game.
 
-This project helped me practice conditional statements, random number generation, lists, user input handling, and game logic.
+This project helped me practice loops, conditional statements, random number generation, user input handling, and game logic.
 
 ---
 
@@ -15,6 +15,8 @@ This project helped me practice conditional statements, random number generation
 ✅ User vs Computer Gameplay
 
 ✅ Random Computer Choice
+
+✅ Multiple Attempts
 
 ✅ Win, Lose, and Draw Detection
 
@@ -36,36 +38,36 @@ This project helped me practice conditional statements, random number generation
 - Variables
 - Lists
 - User Input
+- For Loops
 - If-Elif-Else Statements
 - Comparison Operators
 - Random Choice Generation
 - Game Logic
+- Break Statement
 
 ---
 
 🎯 How It Works
 
-1️⃣ The user chooses:
-
-- Rock
-- Paper
-- Scissors
+1️⃣ The user chooses Rock, Paper, or Scissor.
 
 2️⃣ The computer randomly selects one option.
 
 3️⃣ The program compares both choices.
 
-4️⃣ The winner is displayed.
+4️⃣ If the user wins, the game ends.
+
+5️⃣ If the user loses, another attempt is given.
 
 ---
 
 📋 Game Rules
 
-✊ Rock beats Scissors
+✊ Rock beats Scissor
 
 📄 Paper beats Rock
 
-✂️ Scissors beats Paper
+✂️ Scissor beats Paper
 
 🤝 Same choice = Draw
 
@@ -73,48 +75,35 @@ This project helped me practice conditional statements, random number generation
 
 💻 Sample Output
 
-User Wins
-
 rock, paper or scissor: rock
 
-COMPUTER CHOOSES scissor
+COMPUTER CHOOSES paper
 
-🎉 User Wins!
-
-Computer Wins
+Computer Wins!! (Next try 1/3)
 
 rock, paper or scissor: paper
 
-COMPUTER CHOOSES scissor
-
-💻 Computer Wins!
-
-Draw
-
-rock, paper or scissor: rock
-
 COMPUTER CHOOSES rock
 
-🤝 Match Draw!
+User Wins!!
 
 ---
 
 📂 Project Structure
 
-Rock-Paper-Scissors-Game/
+Rock-Paper-Scissor-Game/
 │
-├── rock_paper_scissors.py
+├── rock_paper_scissor.py
 └── README.md
 
 ---
 
 🌱 Future Improvements
 
-- 🔄 Multiple Attempts Mode
-- 🏆 Score Tracking
-- 🎮 Best of 3 / Best of 5
+- 🏆 Score Tracking System
+- 🎮 Best of 5 Mode
 - 👥 Two Player Mode
-- 🔊 Sound Effects
+- 🔄 Play Again Option
 - 🖥️ GUI Version
 
 ---
